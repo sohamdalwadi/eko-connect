@@ -10,6 +10,8 @@
     "Added dedicated Portrait layout with Calendar + Deity/Panchang panel side-by-side",
     "Unlocked full-sensor auto-rotation between Portrait and Landscape",
     "Enhanced hourly, Choghadiya change, and sunrise/sunset audio with AI insights",
+    "Added Auto-start on device boot toggle in Settings",
+    "Added configurable daily OTA update check time (default 10:00 AM)",
     "Cleaned up unused light-theme screens; single Dark Sanctuary theme"
   ]
 }
