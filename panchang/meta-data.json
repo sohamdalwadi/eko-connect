@@ -1,15 +1,15 @@
-﻿{
+{
   "app": "Shubh Panchang",
-  "version": "0.0.1",
-  "versionCode": 1,
+  "version": "0.0.2",
+  "versionCode": 2,
   "releaseDate": "2026-12-13",
   "apkUrl": "https://sohamdalwadi.github.io/eko-connect/panchang/panchang.apk",
   "releaseNotes": [
-    "Initial OTA release (v0.0.1)",
-    "Always-On Landscape Desk Clock & Hindu Calendar (Android 8+)",
-    "4 clock modes: Minimal/Detailed Analog & Digital with Gujarati & English",
-    "Antique Vedic brass clock hands, Moon Phase assets & 35-city location picker",
-    "Deity of the day, Choghadiya change & hourly bell/TTS audio (6 AM - 11 PM configurable)",
-    "Auto-start on boot, battery bar, and in-app OTA update popup"
+    "Added free Google AI (Gemini) integration with auto model detection and offline caching",
+    "Added India holidays, daily highlight, rotating Subhashit ticker, and Do/Avoid tips",
+    "Added dedicated Portrait layout with Calendar + Deity/Panchang panel side-by-side",
+    "Unlocked full-sensor auto-rotation between Portrait and Landscape",
+    "Enhanced hourly, Choghadiya change, and sunrise/sunset audio with AI insights",
+    "Cleaned up unused light-theme screens; single Dark Sanctuary theme"
   ]
 }
