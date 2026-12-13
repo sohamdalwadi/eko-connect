@@ -1,17 +1,12 @@
 {
   "app": "Shubh Panchang",
-  "version": "0.0.2",
-  "versionCode": 2,
+  "version": "0.0.3",
+  "versionCode": 3,
   "releaseDate": "2026-12-13",
   "apkUrl": "https://sohamdalwadi.github.io/eko-connect/panchang/panchang.apk",
   "releaseNotes": [
-    "Added free Google AI (Gemini) integration with auto model detection and offline caching",
-    "Added India holidays, daily highlight, rotating Subhashit ticker, and Do/Avoid tips",
-    "Added dedicated Portrait layout with Calendar + Deity/Panchang panel side-by-side",
-    "Unlocked full-sensor auto-rotation between Portrait and Landscape",
-    "Enhanced hourly, Choghadiya change, and sunrise/sunset audio with AI insights",
-    "Added Auto-start on device boot toggle and Auto Night Dim during quiet hours",
-    "Upgraded Check for Updates button with live spinner, status feedback & daily schedule",
-    "Made Settings & AI dialogs scrollable; cleaned up unused light-theme screens"
+    "Fixed duplicate audio playback with persisted dedup keys and 15s cooldown",
+    "Added live Open-Meteo weather badge (free, no API key, 30m cache) in header",
+    "Safe MediaPlayer & TTS cleanup to prevent overlapping bells or speech"
   ]
 }
