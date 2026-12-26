@@ -1,14 +1,12 @@
 {
   "app": "Shubh Panchang",
-  "version": "0.0.4",
-  "versionCode": 4,
-  "releaseDate": "2026-12-22",
+  "version": "0.0.5",
+  "versionCode": 5,
+  "releaseDate": "2026-12-26",
   "apkUrl": "https://sohamdalwadi.github.io/eko-connect/panchang/panchang.apk",
   "releaseNotes": [
-    "Added Gujarat regional & spiritual observances (e.g. Bapa Sitaram Jayanti, Jalaram Jayanti) to AI calendar",
-    "Added AI Insights & Suvichar card directly inside the 3rd column (Portrait & Landscape)",
-    "Spoken Suvichar + holiday reminders in both Hourly and Choghadiya-change audio",
-    "Responsive phone Portrait & Landscape layouts while keeping tablet views intact",
-    "Performance & stability polish: cached DateTimeFormatters, safe BootReceiver, and core unit tests"
+    "Fixed Purnima (Poonam) date calculation using Moonrise/Evening rule (Dec 23, 2026)",
+    "Added 1-minute battery voice alerts when <= 15% (plug in) or 100% (unplug)",
+    "Stops active battery alert audio immediately when charger is plugged or unplugged"
   ]
 }
